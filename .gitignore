@@ -1,0 +1,33 @@
+# Accès locaux
+.env
+.env.*
+!.env.example
+.envrc
+*.pem
+.streamlit/secrets.toml
+
+# Environnements et fichiers de travail
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.DS_Store
+.vscode/
+.idea/
+.backups/
+tmp/
+*.tmp
+*.lock
+~$*
+
+# Les données JSON gelées sont la référence.
+data/*.parquet
+data/products.csv
+data/vectors-*.npy
+
+# Sources de mise en page et anciens exports
+build_report.py
+requirements-report.txt
+output/*.zip
+output/Ovyra-Studio-rapport.docx
+output/pdf/Ovyra-Studio-preannotation.pdf

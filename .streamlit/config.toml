@@ -1,0 +1,23 @@
+[client]
+toolbarMode = "minimal"
+
+[theme]
+base = "light"
+primaryColor = "#AA385D"
+backgroundColor = "#FFFBFA"
+secondaryBackgroundColor = "#FAF2F4"
+textColor = "#422C3C"
+font = "sans serif"
+headingFont = "serif"
+headingFontWeights = [600, 600, 600, 600, 600, 600]
+baseRadius = "0.85rem"
+buttonRadius = "0.85rem"
+borderColor = "#E8DAE0"
+showWidgetBorder = true
+chartCategoricalColors = ["#BE4D73", "#448579", "#8964AD", "#D79159", "#5784AC", "#BB709A"]
+linkColor = "#9A3158"
+
+[theme.sidebar]
+backgroundColor = "#FFFFFF"
+secondaryBackgroundColor = "#FBF4F6"
+textColor = "#47303F"

@@ -1,0 +1,12 @@
+requests>=2.32,<3
+streamlit>=1.50,<2
+sentence-transformers>=3.3,<6
+numpy>=1.26,<2
+openai>=2,<3
+python-dotenv>=1,<2
+pyarrow>=17,<20
+fsspec[http]>=2024.6
+pandas>=2,<3
+duckdb>=1.1,<2
+
+pydantic>=2.8,<3

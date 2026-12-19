@@ -1,0 +1,44 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="920" height="520" viewBox="0 0 920 520">
+<rect width="100%" height="100%" fill="#f8f6f1"/><g font-family="Helvetica, sans-serif" fill="#243b30">
+<text x="26" y="38" font-size="25">Ovyra Studio · strict</text>
+<text x="26" y="66" font-size="14">N0   40/40 essais · N1   40/40 essais · N2   120/120 essais · N3   120/120 essais</text>
+<text x="26" y="88" font-size="14">Données partielles ou pilote</text>
+<text x="26" y="128" font-size="18">Recall@5</text>
+<text x="26" y="160" font-size="14">N0</text>
+<text x="61" y="160" font-size="14">—</text>
+<text x="26" y="193" font-size="14">N1</text>
+<rect x="61" y="179" width="47.40" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="193" font-size="14">20.0% · n=30</text>
+<text x="26" y="226" font-size="14">N2</text>
+<rect x="61" y="212" width="68.47" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="226" font-size="14">28.9% · n=90</text>
+<text x="26" y="259" font-size="14">N3</text>
+<rect x="61" y="245" width="76.37" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="259" font-size="14">32.2% · n=90</text>
+<text x="477" y="128" font-size="18">Latence moyenne (s)</text>
+<text x="477" y="160" font-size="14">N0</text>
+<rect x="512" y="146" width="59.48" height="16" rx="4" fill="#426c54"/>
+<text x="759" y="160" font-size="14">1.49</text>
+<text x="477" y="193" font-size="14">N1</text>
+<rect x="512" y="179" width="66.09" height="16" rx="4" fill="#426c54"/>
+<text x="759" y="193" font-size="14">1.66</text>
+<text x="477" y="226" font-size="14">N2</text>
+<rect x="512" y="212" width="170.94" height="16" rx="4" fill="#426c54"/>
+<text x="759" y="226" font-size="14">4.28</text>
+<text x="477" y="259" font-size="14">N3</text>
+<rect x="512" y="245" width="237.00" height="16" rx="4" fill="#426c54"/>
+<text x="759" y="259" font-size="14">5.94</text>
+<text x="26" y="332" font-size="18">Tokens moyens</text>
+<text x="26" y="364" font-size="14">N0</text>
+<rect x="61" y="350" width="9.07" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="364" font-size="14">397.68</text>
+<text x="26" y="397" font-size="14">N1</text>
+<rect x="61" y="383" width="38.39" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="397" font-size="14">1682.62</text>
+<text x="26" y="430" font-size="14">N2</text>
+<rect x="61" y="416" width="237.00" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="430" font-size="14">10387.58</text>
+<text x="26" y="463" font-size="14">N3</text>
+<rect x="61" y="449" width="223.99" height="16" rx="4" fill="#426c54"/>
+<text x="308" y="463" font-size="14">9817.18</text>
+</g></svg>

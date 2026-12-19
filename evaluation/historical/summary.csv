@@ -1,0 +1,5 @@
+level,completed,planned,pending_annotations,technical_errors,latency,tokens,failed_latency,failed_tokens,known_calls,tokens_total,cost_estimated_usd,unpriced_rows,input_tokens,cached_tokens,cache_write_tokens,output_tokens,accuracy,accuracy_n,recall_at_5,recall_at_5_n,recall_union,recall_union_n,faithful,faithful_n,citation_correct,citation_correct_n,abstention,abstention_n,clarification,clarification_n,task_success,task_success_n,accuracy_first,pass3,pass3_n,pass3_accuracy,pass3_accuracy_n,wrong,wrong_commented,errors_to_analyze,complete,improved,degraded,unchanged,paired_cases
+0,40,40,40,0,1.49431733125,310.5,0,0,0,12420,,40,,,,,,0,,0,,0,,0,,0,,0,,0,,0,,,0,,0,0,0,,False,,,,
+1,40,40,40,0,1.9030757990000005,1613.725,0,0,0,64549,,40,,,,,,0,0.2,30,0.2,30,,0,,0,,0,,0,,0,,,0,,0,0,0,,False,0,0,0,0
+2,10,120,10,0,4.501530349800001,1251,0,0,0,12510,,10,,,,,,0,0.8,10,0.8,10,,0,,0,,0,,0,,0,,,0,,0,0,0,,False,0,0,0,0
+3,0,120,0,0,,,0,0,0,0,,0,,,,,,0,,0,,0,,0,,0,,0,,0,,0,,,0,,0,0,0,,False,0,0,0,0

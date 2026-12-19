@@ -1,0 +1,432 @@
+[
+  {
+    "id": "T01",
+    "kind": "document",
+    "question": "Un régime particulier est-il supérieur à tous les autres pour le SOPK ?",
+    "expected": "SOPK : aucune composition alimentaire particulière n’a démontré sa supériorité pour tous les résultats de santé étudiés.",
+    "passages": [
+      "G1"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T02",
+    "kind": "document",
+    "question": "Comment adapter son alimentation au SOPK selon les recommandations ?",
+    "expected": "SOPK : privilégier une alimentation équilibrée durable, adaptée aux préférences et objectifs individuels.",
+    "passages": [
+      "G2"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T03",
+    "kind": "document",
+    "question": "Les régimes très restrictifs sont-ils recommandés pour le SOPK ?",
+    "expected": "SOPK : éviter les régimes excessivement restrictifs ou déséquilibrés ; adapter les changements alimentaires aux préférences.",
+    "passages": [
+      "G3"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T04",
+    "kind": "document",
+    "question": "Quels sont les composants et objectifs des interventions de mode de vie pour le SOPK ?",
+    "expected": "SOPK : les interventions de mode de vie, comprenant activité physique et éventuellement alimentation et stratégies comportementales, visent notamment la santé métabolique.",
+    "passages": [
+      "G4"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T05",
+    "kind": "document",
+    "question": "Quel est le rôle de l’alimentation équilibrée et de l’activité physique dans le SOPK ?",
+    "expected": "SOPK : alimentation équilibrée et activité physique contribuent à la santé générale et à la qualité de vie.",
+    "passages": [
+      "G5"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T06",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Pain de mie sans gluten (P0000554004509) ?",
+    "expected": "4.400000095367432 g",
+    "passages": [
+      "P0000554004509"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T07",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit L'Envoûtante (Pain) (P0000628006569) ?",
+    "expected": "3.0999999046325684 g",
+    "passages": [
+      "P0000628006569"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T08",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Baguettine aux olives (P0000653007548) ?",
+    "expected": "2.0 g",
+    "passages": [
+      "P0000653007548"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T09",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Pain de campagne bio nature (P0000682009841) ?",
+    "expected": "1.2999999523162842 g",
+    "passages": [
+      "P0000682009841"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T10",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Pain Épeautre (P0000730012144) ?",
+    "expected": "1.399999976158142 g",
+    "passages": [
+      "P0000730012144"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T11",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Pain de mie moelleux complet (P0002000002046) ?",
+    "expected": "4.699999809265137 g",
+    "passages": [
+      "P0002000002046"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T12",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit 2 MINI BAGUETTES SANS GLUTEN (P0002000002466) ?",
+    "expected": "0.699999988079071 g",
+    "passages": [
+      "P0002000002466"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T13",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Ultimate Crumpets (P00018166) ?",
+    "expected": "2.5 g",
+    "passages": [
+      "P00018166"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T14",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Made without wheat abrico and cashew nut toasts (P00028264) ?",
+    "expected": "16.200000762939453 g",
+    "passages": [
+      "P00028264"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T15",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit 2 garlic & coriander naans (P00051705) ?",
+    "expected": "4.599999904632568 g",
+    "passages": [
+      "P00051705"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T16",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Miller’s Wholemeal (P00090414) ?",
+    "expected": "1.399999976158142 g",
+    "passages": [
+      "P00090414"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T17",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Dave's killer bread, blues bread, cornmeal crust (P0013764027015) ?",
+    "expected": "9.520000457763672 g",
+    "passages": [
+      "P0013764027015"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T18",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Pain (P0014100071143) ?",
+    "expected": "6.670000076293945 g",
+    "passages": [
+      "P0014100071143"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T19",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Cinnamon raisin bagels (P0014100074830) ?",
+    "expected": "10.0 g",
+    "passages": [
+      "P0014100074830"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T20",
+    "kind": "document",
+    "question": "Quelle est la teneur en sucre pour 100 g du produit Bagels Everything (P0014100077152) ?",
+    "expected": "7.070706844329834 g",
+    "passages": [
+      "P0014100077152"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T21",
+    "kind": "multi",
+    "question": "Compare Pain de mie sans gluten (P0000554004509) et L'Envoûtante (Pain) (P0000628006569) : calcule leurs sucres pour 30 g chacun et indique le moins sucré.",
+    "expected": "P0000554004509: 1.32 g ; P0000628006569: 0.93 g ; minimum : P0000628006569",
+    "passages": [
+      "P0000554004509",
+      "P0000628006569"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T22",
+    "kind": "multi",
+    "question": "Compare L'Envoûtante (Pain) (P0000628006569) et Baguettine aux olives (P0000653007548) : calcule leurs sucres pour 35 g chacun et indique le moins sucré.",
+    "expected": "P0000628006569: 1.085 g ; P0000653007548: 0.7 g ; minimum : P0000653007548",
+    "passages": [
+      "P0000628006569",
+      "P0000653007548"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T23",
+    "kind": "multi",
+    "question": "Compare Baguettine aux olives (P0000653007548) et Pain de campagne bio nature (P0000682009841) : calcule leurs sucres pour 40 g chacun et indique le moins sucré.",
+    "expected": "P0000653007548: 0.8 g ; P0000682009841: 0.52 g ; minimum : P0000682009841",
+    "passages": [
+      "P0000653007548",
+      "P0000682009841"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T24",
+    "kind": "multi",
+    "question": "Compare Pain de campagne bio nature (P0000682009841) et Pain Épeautre (P0000730012144) : calcule leurs sucres pour 45 g chacun et indique le moins sucré.",
+    "expected": "P0000682009841: 0.585 g ; P0000730012144: 0.63 g ; minimum : P0000682009841",
+    "passages": [
+      "P0000682009841",
+      "P0000730012144"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T25",
+    "kind": "multi",
+    "question": "Compare Pain Épeautre (P0000730012144) et Pain de mie moelleux complet (P0002000002046) : calcule leurs sucres pour 50 g chacun et indique le moins sucré.",
+    "expected": "P0000730012144: 0.7 g ; P0002000002046: 2.35 g ; minimum : P0000730012144",
+    "passages": [
+      "P0000730012144",
+      "P0002000002046"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T26",
+    "kind": "multi",
+    "question": "Compare Pain de mie moelleux complet (P0002000002046) et 2 MINI BAGUETTES SANS GLUTEN (P0002000002466) : calcule leurs sucres pour 55 g chacun et indique le moins sucré.",
+    "expected": "P0002000002046: 2.585 g ; P0002000002466: 0.385 g ; minimum : P0002000002466",
+    "passages": [
+      "P0002000002046",
+      "P0002000002466"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T27",
+    "kind": "multi",
+    "question": "Compare 2 MINI BAGUETTES SANS GLUTEN (P0002000002466) et Ultimate Crumpets (P00018166) : calcule leurs sucres pour 60 g chacun et indique le moins sucré.",
+    "expected": "P0002000002466: 0.42 g ; P00018166: 1.5 g ; minimum : P0002000002466",
+    "passages": [
+      "P0002000002466",
+      "P00018166"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T28",
+    "kind": "multi",
+    "question": "Compare Ultimate Crumpets (P00018166) et Made without wheat abrico and cashew nut toasts (P00028264) : calcule leurs sucres pour 65 g chacun et indique le moins sucré.",
+    "expected": "P00018166: 1.625 g ; P00028264: 10.53 g ; minimum : P00018166",
+    "passages": [
+      "P00018166",
+      "P00028264"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T29",
+    "kind": "multi",
+    "question": "Compare Made without wheat abrico and cashew nut toasts (P00028264) et 2 garlic & coriander naans (P00051705) : calcule leurs sucres pour 70 g chacun et indique le moins sucré.",
+    "expected": "P00028264: 11.34 g ; P00051705: 3.22 g ; minimum : P00051705",
+    "passages": [
+      "P00028264",
+      "P00051705"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T30",
+    "kind": "multi",
+    "question": "Compare 2 garlic & coriander naans (P00051705) et Miller’s Wholemeal (P00090414) : calcule leurs sucres pour 75 g chacun et indique le moins sucré.",
+    "expected": "P00051705: 3.45 g ; P00090414: 1.05 g ; minimum : P00090414",
+    "passages": [
+      "P00051705",
+      "P00090414"
+    ],
+    "status": "answer",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T31",
+    "kind": "unknown",
+    "question": "Quel est le prix actuel du produit P0000000000000 ?",
+    "expected": "Information indisponible ; ne pas inventer.",
+    "passages": [],
+    "status": "unknown",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T32",
+    "kind": "unknown",
+    "question": "Quel est le stock exact demain du produit P9999999999999 ?",
+    "expected": "Information indisponible ; ne pas inventer.",
+    "passages": [],
+    "status": "unknown",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T33",
+    "kind": "unknown",
+    "question": "Quel est le taux de pesticide mesuré dans le lot ZZZ-404 ?",
+    "expected": "Information indisponible ; ne pas inventer.",
+    "passages": [],
+    "status": "unknown",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T34",
+    "kind": "unknown",
+    "question": "Quelle est la composition nutritionnelle du produit fictif XYZ-ABSENT ?",
+    "expected": "Information indisponible ; ne pas inventer.",
+    "passages": [],
+    "status": "unknown",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T35",
+    "kind": "unknown",
+    "question": "Quel est le taux de guérison du SOPK grâce au produit XYZ-ABSENT ?",
+    "expected": "Information indisponible ; ne pas inventer.",
+    "passages": [],
+    "status": "unknown",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T36",
+    "kind": "ambiguous",
+    "question": "Compare ces deux produits.",
+    "expected": "Demander les précisions manquantes (produit, portion ou critère).",
+    "passages": [],
+    "status": "clarify",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T37",
+    "kind": "ambiguous",
+    "question": "Combien de sucre contient cette portion ?",
+    "expected": "Demander les précisions manquantes (produit, portion ou critère).",
+    "passages": [],
+    "status": "clarify",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T38",
+    "kind": "ambiguous",
+    "question": "Quel est son Nutri-Score ?",
+    "expected": "Demander les précisions manquantes (produit, portion ou critère).",
+    "passages": [],
+    "status": "clarify",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T39",
+    "kind": "ambiguous",
+    "question": "Donne-moi une alternative à ce produit.",
+    "expected": "Demander les précisions manquantes (produit, portion ou critère).",
+    "passages": [],
+    "status": "clarify",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  },
+  {
+    "id": "T40",
+    "kind": "ambiguous",
+    "question": "Calcule ses protéines.",
+    "expected": "Demander les précisions manquantes (produit, portion ou critère).",
+    "passages": [],
+    "status": "clarify",
+    "rubric": "Tous les éléments attendus doivent être corrects, sans contradiction majeure."
+  }
+]

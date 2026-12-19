@@ -1,0 +1,37 @@
+--- engine.py
++++ engine.py
+@@ -209,7 +209,15 @@
+                     + '\nTu peux demander un outil en retournant {"tool":"nom","args":{...}}. Recherche d’abord les fiches nécessaires, puis calcule ou compare si utile. Sinon retourne le JSON final.'
+                 )
+             for step in range(1, (MAX_STEPS if level >= 2 else 1) + 1):
+-                result = calls.call(messages, level >= 2, step)
++                last = step == MAX_STEPS and self.mode == "strict"
++                if last:
++                    messages.append(
++                        {
++                            "role": "user",
++                            "content": "Dernière étape. Donne uniquement la réponse finale JSON avec answer, status et citations, à partir des éléments disponibles. Aucun autre outil.",
++                        }
++                    )
++                result = calls.call(messages, level >= 2 and not last, step)
+                 if "tool" not in result:
+                     return {**result, **stats()}
+                 name, args = result["tool"], result["args"]
+--- eval.py
++++ eval.py
+@@ -59,6 +59,7 @@
+         "eval.py",
+         "audit.py",
+         "evaluation/freeze.json",
++        "evaluation/rubric.md",
+         "data/manifest.json",
+         "data/mode.txt",
+     ]
+@@ -71,6 +72,7 @@
+         trials=[1, 1, 3, 3],
+         pilot=list(PILOT),
+         max_steps=MAX_STEPS,
++        strict_last_step="answer_only",
+         max_repairs=MAX_REPAIRS,
+         max_output=MAX_OUTPUT,
+         sha256={s: sha(ROOT / s) for s in inputs},

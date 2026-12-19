@@ -1,0 +1,17 @@
+case,level,trial,kind,correct,abstention,clarification,recall_at_5,recall_union,faithful,citation_correct,task_success,unsupported_ids,comment,pending
+T01,0,1,document,,,,,,,,,,,True
+T21,0,1,multi,,,,,,,,,,,True
+T31,0,1,unknown,,,,,,,,,,,True
+T36,0,1,ambiguous,,,,,,,,,,,True
+T01,1,1,document,,,,1.0,1.0,,,,,,True
+T21,1,1,multi,,,,0.0,0.0,,,,,,True
+T31,1,1,unknown,,,,,,,,,,,True
+T36,1,1,ambiguous,,,,,,,,,,,True
+T01,2,1,document,,,,1.0,1.0,,,,,,True
+T21,2,1,multi,,,,0.0,0.0,,,,,,True
+T31,2,1,unknown,,,,,,,,,,,True
+T36,2,1,ambiguous,,,,,,,,,,,True
+T01,3,1,document,,,,1.0,1.0,,,,,,True
+T21,3,1,multi,,,,0.0,0.0,,,,,,True
+T31,3,1,unknown,,,,,,,,,,,True
+T36,3,1,ambiguous,,,,,,,,,,,True

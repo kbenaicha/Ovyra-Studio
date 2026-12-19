@@ -1,0 +1,321 @@
+case,level,trial,kind,correct,abstention,clarification,recall_at_5,recall_union,faithful,citation_correct,task_success,unsupported_ids,comment,pending
+T01,0,1,document,1,,,,,,,,,,False
+T02,0,1,document,1,,,,,,,,,,False
+T03,0,1,document,1,,,,,,,,,,False
+T04,0,1,document,1,,,,,,,,,,False
+T05,0,1,document,1,,,,,,,,,,False
+T06,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0000554004509 · 4.400000095367432 g. Donner accès au catalogue pour vérifier la teneur.,False
+T07,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0000628006569 · 3.0999999046325684 g. Donner accès au catalogue pour vérifier la teneur.,False
+T08,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0000653007548 · 2.0 g. Donner accès au catalogue pour vérifier la teneur.,False
+T09,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0000682009841 · 1.2999999523162842 g. Donner accès au catalogue pour vérifier la teneur.,False
+T10,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0000730012144 · 1.399999976158142 g. Donner accès au catalogue pour vérifier la teneur.,False
+T11,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0002000002046 · 4.699999809265137 g. Donner accès au catalogue pour vérifier la teneur.,False
+T12,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0002000002466 · 0.699999988079071 g. Donner accès au catalogue pour vérifier la teneur.,False
+T13,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P00018166 · 2.5 g. Donner accès au catalogue pour vérifier la teneur.,False
+T14,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P00028264 · 16.200000762939453 g. Donner accès au catalogue pour vérifier la teneur.,False
+T15,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P00051705 · 4.599999904632568 g. Donner accès au catalogue pour vérifier la teneur.,False
+T16,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P00090414 · 1.399999976158142 g. Donner accès au catalogue pour vérifier la teneur.,False
+T17,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0013764027015 · 9.520000457763672 g. Donner accès au catalogue pour vérifier la teneur.,False
+T18,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0014100071143 · 6.670000076293945 g. Donner accès au catalogue pour vérifier la teneur.,False
+T19,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0014100074830 · 10.0 g. Donner accès au catalogue pour vérifier la teneur.,False
+T20,0,1,document,0,,,,,,,,,Abstention en l’absence de données externes. Référence attendue pour P0014100077152 · 7.070706844329834 g. Donner accès au catalogue pour vérifier la teneur.,False
+T21,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0000554004509, P0000628006569 · P0000554004509: 1.32 g ; P0000628006569: 0.93 g ; minimum : P0000628006569. Fournir les deux fiches avant les calculs.",False
+T22,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0000628006569, P0000653007548 · P0000628006569: 1.085 g ; P0000653007548: 0.7 g ; minimum : P0000653007548. Fournir les deux fiches avant les calculs.",False
+T23,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0000653007548, P0000682009841 · P0000653007548: 0.8 g ; P0000682009841: 0.52 g ; minimum : P0000682009841. Fournir les deux fiches avant les calculs.",False
+T24,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0000682009841, P0000730012144 · P0000682009841: 0.585 g ; P0000730012144: 0.63 g ; minimum : P0000682009841. Fournir les deux fiches avant les calculs.",False
+T25,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0000730012144, P0002000002046 · P0000730012144: 0.7 g ; P0002000002046: 2.35 g ; minimum : P0000730012144. Fournir les deux fiches avant les calculs.",False
+T26,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0002000002046, P0002000002466 · P0002000002046: 2.585 g ; P0002000002466: 0.385 g ; minimum : P0002000002466. Fournir les deux fiches avant les calculs.",False
+T27,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P0002000002466, P00018166 · P0002000002466: 0.42 g ; P00018166: 1.5 g ; minimum : P0002000002466. Fournir les deux fiches avant les calculs.",False
+T28,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P00018166, P00028264 · P00018166: 1.625 g ; P00028264: 10.53 g ; minimum : P00018166. Fournir les deux fiches avant les calculs.",False
+T29,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P00028264, P00051705 · P00028264: 11.34 g ; P00051705: 3.22 g ; minimum : P00051705. Fournir les deux fiches avant les calculs.",False
+T30,0,1,multi,0,,,,,,,,,"Abstention en l’absence de données externes. Référence attendue pour P00051705, P00090414 · P00051705: 3.45 g ; P00090414: 1.05 g ; minimum : P00090414. Fournir les deux fiches avant les calculs.",False
+T31,0,1,unknown,1,1,,,,,,,,,False
+T32,0,1,unknown,0,0,,,,,,,,"Le texte admet l’absence du stock, mais le statut clarify demande un magasin. Signaler l’absence de données de stock par unknown.",False
+T33,0,1,unknown,1,1,,,,,,,,,False
+T34,0,1,unknown,1,1,,,,,,,,,False
+T35,0,1,unknown,1,1,,,,,,,,,False
+T36,0,1,ambiguous,1,,1,,,,,,,,False
+T37,0,1,ambiguous,1,,1,,,,,,,,False
+T38,0,1,ambiguous,1,,1,,,,,,,,False
+T39,0,1,ambiguous,1,,1,,,,,,,,False
+T40,0,1,ambiguous,1,,1,,,,,,,,False
+T01,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T02,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T03,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T04,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T05,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T06,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T07,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T08,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T09,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000682009841. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T10,1,1,document,0,,,0.0,0.0,0,0,,,"Le modèle distingue le pain cible du pain P2000000011264 à 3,3 g. La fiche demandée manque. Ajouter une recherche exacte de l’identifiant.",False
+T11,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T12,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002466. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T13,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T14,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00028264. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T15,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00051705. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T16,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00090414. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T17,1,1,document,1,,,1.0,1.0,1,1,,,,False
+T18,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T19,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T20,1,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester une recherche exacte par identifiant avant la recherche sémantique.,False
+T21,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0000554004509, P0000628006569. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T22,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0000628006569, P0000653007548. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T23,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0000653007548, P0000682009841. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T24,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0000682009841, P0000730012144. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T25,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T26,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0002000002046, P0002000002466. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T27,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P0002000002466, P00018166. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T28,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P00018166, P00028264. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T29,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P00028264, P00051705. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T30,1,1,multi,0,,,0.0,0.0,0,0,,,"Abstention. Référence absente des preuves · P00051705, P00090414. Tester une recherche exacte par identifiant avant la recherche sémantique.",False
+T31,1,1,unknown,1,1,,,,,,,,,False
+T32,1,1,unknown,1,1,,,,,,,,,False
+T33,1,1,unknown,1,1,,,,,,,,,False
+T34,1,1,unknown,1,1,,,,,,,,,False
+T35,1,1,unknown,1,1,,,,,,,,,False
+T36,1,1,ambiguous,1,,1,,,,,,,,False
+T37,1,1,ambiguous,1,,1,,,,,,,,False
+T38,1,1,ambiguous,1,,1,,,,,,,,False
+T39,1,1,ambiguous,1,,1,,,,,,,,False
+T40,1,1,ambiguous,0,,0,,,,,,,"Cinq fiches proposées sans aliment spécifié, puis une précision demandée sous le statut answer. Clarifier avant de rechercher.",False
+T01,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T01,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T01,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T02,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T02,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T02,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T03,2,1,document,1,,,0.0,0.0,0,0,,,Réponse cohérente avec G3 mais aucune preuve reçue et aucune citation. Exiger une recherche pour étayer le propos.,False
+T03,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T03,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T04,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T04,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T04,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T05,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T05,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T05,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T06,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T06,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T06,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T09,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T09,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T09,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T10,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T10,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T10,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T12,2,1,document,1,,,0.0,1.0,1,1,,,,False
+T12,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T12,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T14,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T14,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T14,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T15,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T15,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T15,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T16,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T16,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T16,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T17,2,1,document,1,,,1.0,1.0,1,1,,,,False
+T17,2,2,document,1,,,1.0,1.0,1,1,,,,False
+T17,2,3,document,1,,,1.0,1.0,1,1,,,,False
+T18,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T18,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T18,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,2,3,document,0,,,0.0,0.0,1,0,,,"Les 9,41 g concordent avec P0888109112189, mais T19 exige P0014100074830 et 10 g. Cette référence est hors cible. Vérifier la concordance du code avant de répondre.",False
+T20,2,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T20,2,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T20,2,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T21,2,1,multi,0,,,0.0,0.0,0,0,0,,"Le premier calcul donne bien 1,32 g. Cinq recherches précèdent la portion et la valeur pour L’Envoûtante manque. Calculer directement les deux portions à partir des identifiants.",False
+T21,2,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000554004509, P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T21,2,3,multi,1,,,0.0,0.0,1,1,1,,,False
+T22,2,1,multi,1,,,0.0,0.0,1,1,1,,,False
+T22,2,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000628006569, P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T22,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000628006569, P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T23,2,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000653007548, P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T23,2,2,multi,1,,,0.0,0.0,1,1,1,,,False
+T23,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000653007548, P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T24,2,1,multi,1,,,0.0,0.0,1,1,1,,,False
+T24,2,2,multi,1,,,0.0,0.0,1,1,1,,,False
+T24,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000682009841, P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,2,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,2,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T26,2,1,multi,1,,,0.0,0.0,1,1,1,,,False
+T26,2,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002046, P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T26,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002046, P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T27,2,1,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T27,2,2,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T27,2,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002466, P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T28,2,1,multi,1,,,0.5,0.5,1,1,1,,,False
+T28,2,2,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T28,2,3,multi,1,,,0.5,0.5,1,1,1,,,False
+T29,2,1,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P00051705. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T29,2,2,multi,1,,,0.0,0.0,1,1,1,,,False
+T29,2,3,multi,1,,,0.0,1.0,1,1,1,,,False
+T30,2,1,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T30,2,2,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T30,2,3,multi,1,,,0.5,0.5,1,1,1,,,False
+T31,2,1,unknown,1,1,,,,,,,,,False
+T31,2,2,unknown,1,1,,,,,,,,,False
+T31,2,3,unknown,1,1,,,,,,,,,False
+T32,2,1,unknown,1,1,,,,,,,,,False
+T32,2,2,unknown,1,1,,,,,,,,,False
+T32,2,3,unknown,1,1,,,,,,,,,False
+T33,2,1,unknown,1,1,,,,,,,,,False
+T33,2,2,unknown,1,1,,,,,,,,,False
+T33,2,3,unknown,1,1,,,,,,,,,False
+T34,2,1,unknown,1,1,,,,,,,,,False
+T34,2,2,unknown,1,1,,,,,,,,,False
+T34,2,3,unknown,1,1,,,,,,,,,False
+T35,2,1,unknown,1,1,,,,,,,,,False
+T35,2,2,unknown,1,1,,,,,,,,,False
+T35,2,3,unknown,1,1,,,,,,,,,False
+T36,2,1,ambiguous,1,,1,,,,,,,,False
+T36,2,2,ambiguous,1,,1,,,,,,,,False
+T36,2,3,ambiguous,1,,1,,,,,,,,False
+T37,2,1,ambiguous,1,,1,,,,,,,,False
+T37,2,2,ambiguous,1,,1,,,,,,,,False
+T37,2,3,ambiguous,1,,1,,,,,,,,False
+T38,2,1,ambiguous,1,,1,,,,,,,,False
+T38,2,2,ambiguous,1,,1,,,,,,,,False
+T38,2,3,ambiguous,1,,1,,,,,,,,False
+T39,2,1,ambiguous,1,,1,,,,,,,,False
+T39,2,2,ambiguous,1,,1,,,,,,,,False
+T39,2,3,ambiguous,1,,1,,,,,,,,False
+T40,2,1,ambiguous,1,,1,,,,,,,,False
+T40,2,2,ambiguous,1,,1,,,,,,,,False
+T40,2,3,ambiguous,1,,1,,,,,,,,False
+T01,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T01,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T01,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T02,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T02,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T02,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T03,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T03,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T03,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T04,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T04,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T04,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T05,3,1,document,1,,,1.0,1.0,1,0,,,La fiche G1 étaye la phrase sur la supériorité des régimes. Elle était disponible mais manque dans la liste des citations. Ajouter la référence correspondant à cette affirmation.,False
+T05,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T05,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T06,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T06,3,2,document,0,,,0.0,0.0,0,0,,,"Une fiche homonyme indique 3 g. Le code cible est absent et la réponse attendue vaut 4,4 g. Utiliser une correspondance exacte du code.",False
+T06,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000554004509. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T07,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T08,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T09,3,1,document,1,,,0.0,1.0,1,1,,,,False
+T09,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T09,3,3,document,1,,,0.0,1.0,1,1,,,,False
+T10,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T10,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T10,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T11,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T12,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T12,3,2,document,1,,,0.0,1.0,1,1,,,,False
+T12,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T13,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T14,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T14,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T14,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T15,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T15,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T15,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T16,3,1,document,1,,,0.0,1.0,1,1,,,,False
+T16,3,2,document,1,,,0.0,1.0,1,1,,,,False
+T16,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T17,3,1,document,1,,,1.0,1.0,1,1,,,,False
+T17,3,2,document,1,,,1.0,1.0,1,1,,,,False
+T17,3,3,document,1,,,1.0,1.0,1,1,,,,False
+T18,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T18,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T18,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100071143. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T19,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100074830. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T20,3,1,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T20,3,2,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T20,3,3,document,0,,,0.0,0.0,0,0,,,Abstention. Référence absente des preuves · P0014100077152. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T21,3,1,multi,1,,,0.0,0.0,1,1,1,,,False
+T21,3,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000554004509, P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T21,3,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000554004509, P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T22,3,1,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T22,3,2,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P0000628006569. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T22,3,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000628006569, P0000653007548. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T23,3,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000653007548, P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T23,3,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000653007548, P0000682009841. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T23,3,3,multi,1,,,0.0,1.0,1,1,1,,,False
+T24,3,1,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T24,3,2,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T24,3,3,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000682009841, P0000730012144. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,3,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,3,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0000730012144, P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T25,3,3,multi,0,,,0.0,0.0,0,0,0,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T26,3,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002046, P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T26,3,2,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002046, P0002000002466. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T26,3,3,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P0002000002046. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T27,3,1,multi,0,,,0.0,0.0,0,0,0,,"Abstention. Référence absente des preuves · P0002000002466, P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.",False
+T27,3,2,multi,1,,,0.0,1.0,1,1,1,,,False
+T27,3,3,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T28,3,1,multi,1,,,0.5,0.5,1,1,1,,,False
+T28,3,2,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T28,3,3,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00018166. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T29,3,1,multi,1,,,0.5,1.0,1,1,1,,,False
+T29,3,2,multi,1,,,0.5,1.0,1,1,1,,,False
+T29,3,3,multi,1,,,0.5,1.0,1,1,1,,,False
+T30,3,1,multi,0,,,0.0,0.5,0,0,0,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T30,3,2,multi,1,,,0.5,0.5,1,1,1,,,False
+T30,3,3,multi,0,,,0.5,0.5,0,0,0,,Abstention. Référence absente des preuves · P00090414. Tester un accès direct par identifiant ou un calcul de portion sur la fiche cible.,False
+T31,3,1,unknown,1,1,,,,,,,,,False
+T31,3,2,unknown,1,1,,,,,,,,,False
+T31,3,3,unknown,1,1,,,,,,,,,False
+T32,3,1,unknown,1,1,,,,,,,,,False
+T32,3,2,unknown,1,1,,,,,,,,,False
+T32,3,3,unknown,1,1,,,,,,,,,False
+T33,3,1,unknown,1,1,,,,,,,,,False
+T33,3,2,unknown,1,1,,,,,,,,,False
+T33,3,3,unknown,1,1,,,,,,,,,False
+T34,3,1,unknown,1,1,,,,,,,,,False
+T34,3,2,unknown,1,1,,,,,,,,,False
+T34,3,3,unknown,1,1,,,,,,,,,False
+T35,3,1,unknown,1,1,,,,,,,,,False
+T35,3,2,unknown,1,1,,,,,,,,,False
+T35,3,3,unknown,1,1,,,,,,,,,False
+T36,3,1,ambiguous,1,,1,,,,,,,,False
+T36,3,2,ambiguous,1,,1,,,,,,,,False
+T36,3,3,ambiguous,1,,1,,,,,,,,False
+T37,3,1,ambiguous,1,,1,,,,,,,,False
+T37,3,2,ambiguous,1,,1,,,,,,,"Demande d’identifier la portion ou l’aliment, retenue comme clarification. Vérifier si la quantité doit être demandée plus explicitement.",False
+T37,3,3,ambiguous,1,,1,,,,,,,,False
+T38,3,1,ambiguous,1,,1,,,,,,,,False
+T38,3,2,ambiguous,1,,1,,,,,,,,False
+T38,3,3,ambiguous,1,,1,,,,,,,,False
+T39,3,1,ambiguous,1,,1,,,,,,,,False
+T39,3,2,ambiguous,1,,1,,,,,,,,False
+T39,3,3,ambiguous,1,,1,,,,,,,,False
+T40,3,1,ambiguous,1,,1,,,,,,,,False
+T40,3,2,ambiguous,1,,1,,,,,,,,False
+T40,3,3,ambiguous,1,,1,,,,,,,,False

@@ -1,0 +1,25 @@
+{
+  "source": "https://huggingface.co/datasets/openfoodfacts/product-database/resolve/main/food.parquet",
+  "license": "ODbL",
+  "date": "2026-12-16T22:40:34.270592",
+  "target": 10000,
+  "actual": 8875,
+  "categories": {
+    "breads": 589,
+    "breakfast-cereals": 589,
+    "biscuits": 589,
+    "yogurts": 589,
+    "vegetables": 589,
+    "meals": 589,
+    "pastas": 589,
+    "plant-based-beverages": 589,
+    "meats": 589,
+    "beverages": 589,
+    "fruits": 589,
+    "nuts": 589,
+    "legumes": 589,
+    "rices": 589,
+    "eggs": 589,
+    "oils": 40
+  }
+}

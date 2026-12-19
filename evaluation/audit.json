@@ -1,0 +1,111 @@
+{
+  "products": 8875,
+  "categories": {
+    "breads": 589,
+    "breakfast-cereals": 589,
+    "biscuits": 589,
+    "yogurts": 589,
+    "vegetables": 589,
+    "meals": 589,
+    "pastas": 589,
+    "plant-based-beverages": 589,
+    "meats": 589,
+    "beverages": 589,
+    "fruits": 589,
+    "nuts": 589,
+    "legumes": 589,
+    "rices": 589,
+    "eggs": 589,
+    "oils": 40
+  },
+  "formats_checked": [
+    "json",
+    "parquet",
+    "csv"
+  ],
+  "duplicate_id": 0,
+  "duplicate_name_brand": 784,
+  "missing": {
+    "id": 0,
+    "nom": 0,
+    "marque": 1701,
+    "categorie": 0,
+    "nutriscore": 0,
+    "nova": 3429,
+    "ingredients": 2923,
+    "source": 0,
+    "base": 0,
+    "sucres": 0,
+    "fibres": 3387,
+    "proteines": 5,
+    "sel": 235,
+    "calories": 8,
+    "graisses": 34,
+    "glucides": 42,
+    "satures": 81
+  },
+  "nutriscore": {
+    "a": 2634,
+    "c": 1776,
+    "b": 1458,
+    "e": 1228,
+    "d": 1199,
+    "unknown": 535,
+    "not-applicable": 45
+  },
+  "base": {
+    "100g": 7697,
+    "100ml": 1178
+  },
+  "out_of_range": {
+    "sucres": 0,
+    "fibres": 0,
+    "proteines": 0,
+    "sel": 0,
+    "calories": 0,
+    "graisses": 0,
+    "glucides": 0,
+    "satures": 0
+  },
+  "signals": {
+    "sucres_sup_glucides": [
+      "P0884912006721",
+      "P3142952144016",
+      "P0613008720209",
+      "P0054900000608",
+      "P0087703157828",
+      "P20175818",
+      "P3143110092019"
+    ],
+    "satures_sup_graisses": [
+      "P2000000105109",
+      "P0201402010820",
+      "P20108908",
+      "P20128357",
+      "P26060910",
+      "P0041390007064",
+      "P0041800202362",
+      "P0059600070876",
+      "P0096619879915",
+      "P0059600061942",
+      "P0633148599305",
+      "P0804798001009",
+      "P0805974204306",
+      "P2000000047645",
+      "P3245390134592"
+    ]
+  },
+  "cases": {
+    "document": 20,
+    "multi": 10,
+    "unknown": 5,
+    "ambiguous": 5
+  },
+  "product_categories_in_cases": {
+    "breads": 35
+  },
+  "legacy_rows": 90,
+  "legacy_tokens": 89479,
+  "legacy_sha256": "a666d07db5b5282ac48a65a67086c9d8362cf8929c9cb0c7af1d20ba16b588d6",
+  "legacy_rankings_reproduced": 48
+}

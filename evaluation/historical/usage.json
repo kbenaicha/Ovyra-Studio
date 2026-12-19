@@ -1,0 +1,36 @@
+{
+  "series": "historical",
+  "recorded_trials": {
+    "known_calls": 0,
+    "tokens_total": 89479,
+    "cost_estimated_usd": null,
+    "unpriced_rows": 90,
+    "input_tokens": null,
+    "cached_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null
+  },
+  "technical_failures": {
+    "known_calls": 0,
+    "tokens_total": 0,
+    "cost_estimated_usd": null,
+    "unpriced_rows": 0,
+    "input_tokens": null,
+    "cached_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null
+  },
+  "total_known": {
+    "known_calls": 0,
+    "tokens_total": 89479,
+    "cost_estimated_usd": null,
+    "unpriced_rows": 90,
+    "input_tokens": null,
+    "cached_tokens": null,
+    "cache_write_tokens": null,
+    "output_tokens": null
+  },
+  "currency": "USD",
+  "pricing": "https://developers.openai.com/api/docs/models/gpt-6-luna",
+  "note": "Estimation au tarif standard. Le relevé du compte fait foi. Les requêtes sans usage communiqué restent inconnues."
+}

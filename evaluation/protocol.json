@@ -1,0 +1,47 @@
+{
+  "model": "gpt-6-luna",
+  "embeddings": "e8f8c211226b894fcb81acc59f3b34ba3efd5f42",
+  "cross_encoder": "1427fd652930e4ba29e8149678df786c240d8825",
+  "top_k": 5,
+  "candidates": 20,
+  "trials": [
+    1,
+    1,
+    3,
+    3
+  ],
+  "pilot": [
+    "T01",
+    "T21",
+    "T31",
+    "T36"
+  ],
+  "max_steps": 7,
+  "strict_last_step": "answer_only",
+  "max_repairs": 1,
+  "max_output": 2048,
+  "sha256": {
+    "engine.py": "3092a8464e4346e68625baa9882cc5bac4d8df6d76815c007c1be6767eb6965a",
+    "catalog.py": "8c35cce129b16da22c7becb7cf0f12975ea94483afb065ae8225c676ff42c76c",
+    "responses.py": "3555cfd50dad5ab6e2279eeedd743f6ffa2b61704d0545a5a5a99e6407dcc867",
+    "eval.py": "4e6494c1d811a48fcdfe5bbc3e50ed9b4e218fd755765b0f0171cb5d75934436",
+    "audit.py": "609405d398f15915791ffe611cb60058da116f4bc73f35f9d7a8461eadaa8343",
+    "evaluation/freeze.json": "a6c6ec4da8ad7de26cee1b79dbbaf7d7060bb426e795a805bf2e87087b86f6ee",
+    "evaluation/rubric.md": "00dd975f993aacd0967eda96979a880654b94823a660ebdfa0730c44db0f9722",
+    "data/manifest.json": "bc0f3eb5379505fdf47fa15bce0597981c15f9e266112fd21371a328da0866ed",
+    "data/mode.txt": "aa33996d60e89311b4d1a920dae03c6d7fa3ae1956c52662e273aad4683e577f"
+  },
+  "corpus": {
+    "evaluation/test_cases.json": "406edfe7f4254a91c18b14fd5bef0d0ac4355fdb5858021f035afe98257c5db5",
+    "data/products.json": "36bd08c845c7c9dc9c8c9ed374c878dd1d5ec820b577136beccf411a2e485e4c",
+    "data/guidelines.json": "623334719b43cfd0bb863efef1cf4ea9e72717e65ccaf6a5e9f41c8522fa34e0"
+  },
+  "original_results": "a666d07db5b5282ac48a65a67086c9d8362cf8929c9cb0c7af1d20ba16b588d6",
+  "evaluation": "Exactitude sur tous les essais. Comparaison sur la moyenne des répétitions par cas. Pass³ sur les 10 multi avec task_success. Recall sur les cinq premiers identifiants distincts et union séparée.",
+  "costs_usd_per_million": {
+    "input": 0.1,
+    "output": 0.5,
+    "cached": 0.01,
+    "cache_write": 0.125
+  }
+}

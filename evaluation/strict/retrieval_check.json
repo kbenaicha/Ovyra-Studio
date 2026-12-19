@@ -1,0 +1,42 @@
+[
+  {
+    "category": "science",
+    "n": 5,
+    "improved": 0,
+    "degraded": 0,
+    "unchanged": 5,
+    "recall_5": 1.0,
+    "recall_20": 1.0,
+    "reranked_5": 1.0
+  },
+  {
+    "category": "fiche",
+    "n": 15,
+    "improved": 1,
+    "degraded": 0,
+    "unchanged": 14,
+    "recall_5": 0.06666666666666667,
+    "recall_20": 0.13333333333333333,
+    "reranked_5": 0.13333333333333333
+  },
+  {
+    "category": "multi",
+    "n": 10,
+    "improved": 2,
+    "degraded": 0,
+    "unchanged": 8,
+    "recall_5": 0.0,
+    "recall_20": 0.1,
+    "reranked_5": 0.1
+  },
+  {
+    "category": "ensemble",
+    "n": 30,
+    "improved": 3,
+    "degraded": 0,
+    "unchanged": 27,
+    "recall_5": 0.2,
+    "recall_20": 0.26666666666666666,
+    "reranked_5": 0.26666666666666666
+  }
+]

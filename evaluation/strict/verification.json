@@ -1,0 +1,24 @@
+{
+  "trials": 320,
+  "pending": 0,
+  "attempts_in_successes": {
+    "0": 40,
+    "1": 40,
+    "2": 383,
+    "3": 367
+  },
+  "outcomes": {
+    "ok": 830
+  },
+  "tool_calls": {
+    "N2_search": 245,
+    "N2_portion": 13,
+    "N2_compare": 5,
+    "N3_search": 240,
+    "N3_compare": 2,
+    "N3_portion": 5
+  },
+  "deterministic_tools_replayed": 25,
+  "technical_failures": 1,
+  "sha256": "3c70947fe232113cc86ac87cc31f839cb71d5c968a034b2088079d4fdba4b0e4"
+}

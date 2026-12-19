@@ -1,0 +1,18 @@
+{
+  "series": "pilot",
+  "mode": "strict",
+  "protocol_sha256": "8b7a0e0710dcd1a3253837bdfc8e3c7c74ede5c2a75fc30050b85e4b595f69d2",
+  "runtime": {
+    "python": "3.9.6",
+    "packages": {
+      "numpy": "1.26.4",
+      "torch": "2.8.0",
+      "sentence-transformers": "5.1.2",
+      "transformers": "4.57.6",
+      "openai": "2.48.0",
+      "pydantic": "2.13.5",
+      "duckdb": "1.4.5",
+      "pandas": "2.3.3"
+    }
+  }
+}

@@ -1,0 +1,11 @@
+# Les contrôles portent sur les octets exacts de la campagne.
+*.py text eol=lf
+*.md text eol=lf
+*.toml text eol=lf
+*.css text eol=lf
+*.csv -text
+*.json -text
+data/mode.txt -text
+*.pdf binary
+*.docx binary
+*.webp binary
