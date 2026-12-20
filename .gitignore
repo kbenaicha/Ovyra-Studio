@@ -25,6 +25,24 @@ data/*.parquet
 data/products.csv
 data/vectors-*.npy
 
+# Synthèses locales du pilote et de l’historique, recalculables avec eval.py
+/evaluation/historical/summary.json
+/evaluation/historical/summary.csv
+/evaluation/historical/comparison.svg
+/evaluation/historical/comparison.csv
+/evaluation/historical/by_category.csv
+/evaluation/historical/scores.csv
+/evaluation/historical/error_analysis.csv
+/evaluation/historical/usage.json
+/evaluation/pilot/summary.json
+/evaluation/pilot/summary.csv
+/evaluation/pilot/comparison.svg
+/evaluation/pilot/comparison.csv
+/evaluation/pilot/by_category.csv
+/evaluation/pilot/scores.csv
+/evaluation/pilot/error_analysis.csv
+/evaluation/pilot/usage.json
+
 # Sources de mise en page et anciens exports
 build_report.py
 requirements-report.txt

@@ -57,6 +57,13 @@ python eval.py --series strict --summary
 
 La commande sans argument affiche l’avancement. La synthèse recalcule les métriques et les graphiques à partir des réponses archivées. Les [indicateurs](evaluation/strict/assisted/summary.csv), la [comparaison par question](evaluation/strict/assisted/comparison.csv) et les [résultats par catégorie](evaluation/strict/assisted/by_category.csv) permettent de vérifier les tableaux du rapport. L’[analyse des erreurs](evaluation/analyse_erreurs.md) commente cinq observations par niveau.
 
+Les synthèses de l’historique et du pilote sont facultatives. Pour les recréer localement à partir des essais enregistrés, sans appel à l’API, exécuter les commandes suivantes.
+
+```bash
+python eval.py --series historical --summary
+python eval.py --series pilot --summary
+```
+
 Le contrôle complémentaire du reclassement utilise les [30 requêtes documentées](evaluation/strict/retrieval_check.csv) sans reformulation. Si les deux modèles sont disponibles localement, on peut le reproduire avec la commande suivante.
 
 ```bash
@@ -84,4 +91,4 @@ Les 25 questions sur les produits portent sur des pains. Les trois essais par ag
 | `prepare.py`, `freeze_tests.py` | Préparation initiale, protégée contre l’écrasement du jeu de référence |
 | `tests/` | Tests locaux sans appels de génération |
 
-Pour préparer une archive locale, exécuter `python package_submission.py`. Le script vérifie les empreintes et sélectionne explicitement les fichiers de rendu. Le fichier de secrets, les caches, les sauvegardes et l’environnement virtuel restent exclus. Consulter les [conditions de diffusion](SOURCES.md) avant toute publication externe.
+Consulter les [conditions de diffusion](SOURCES.md) avant toute publication externe.

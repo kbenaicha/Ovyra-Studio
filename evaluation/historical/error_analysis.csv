@@ -1,1 +1,0 @@
-case,kind,level,trial,seed,question,expected,expected_status,expected_passages,answer,status,citations,retrieved,trace,tokens,latency,error,origin,attempts,usage_complete,estimated_usd,comment
